@@ -43,5 +43,5 @@
   <text x="388" y="136" font-size="12" fill="#222">C1 1000µF</text>
   <text x="356" y="104" font-size="12" fill="#d62828">+</text>
   <!-- legend -->
-  <text x="40" y="350" font-size="13" fill="#444">빨강 5V · 검정 GND · 초록 데이터. C1은 긴 다리(+)를 5V 쪽에. R1은 링의 DIN 가까이에.</text>
+  <text x="40" y="350" font-size="13" fill="#444">링 입력 커넥터에 연결 (전선 색별 역할은 링 뒷면으로 확인). C1은 긴 다리(+)를 5V 쪽에. R1은 DIN 쪽 가까이에.</text>
 </svg>
