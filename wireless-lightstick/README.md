@@ -86,6 +86,7 @@ flowchart LR
 | 1 | USB를 꽂아도 PC가 반응하지 않고 파란불과 빨간불만 켜짐 | ESP32 보드가 아니라 TP4056 충전 모듈을 꽂음 | ESP32-C3 SuperMini에 USB를 연결 |
 | 1 | 보드 연결이 붙었다 끊겼다 반복 | 기존 펌웨어가 USB를 계속 재시작시키는 상태로 추정 | 업로드를 시작하니 멈춤. 계속되면 BOOT를 누른 채 RESET 후 업로드 |
 | 1 | 업로드 오류 `This chip is ESP32-C3, not ESP32-S3` | IDE에서 보드를 ESP32-S3로 선택함 | 보드를 `ESP32C3 Dev Module`로 변경 |
+| 1 | LED는 깜빡이는데 시리얼 모니터에 글자가 안 나옴 | USB CDC On Boot가 꺼져 있으면 `Serial`이 USB로 나가지 않음 | 도구 메뉴에서 USB CDC On Boot를 `Enabled`로 바꾸고 다시 업로드 |
 
 ## 문서
 
