@@ -52,7 +52,7 @@ flowchart LR
 |---|---|---|
 | 리모컨 | SW1 → GND | GPIO 3 |
 | 리모컨 | SW2 양쪽 단자, 가운데 단자 → GND | GPIO 5, GPIO 6 |
-| 응원봉 | R1 330Ω → D1 DIN | GPIO 4 |
+| 응원봉 | R1 330Ω → D1 DIN ([배선도](docs/images/step2_wiring.svg)) | GPIO 4 |
 | 응원봉 | M1 OUT+ → SW3 → 보드 5V, D1 VDD (C1을 VDD-GND 사이에) | 5V |
 
 핀 번호는 시제품 단계에서 확정합니다. 배선도 그림은 해당 단계에서 추가합니다.
@@ -69,9 +69,9 @@ flowchart LR
 
 | 단계 | 내용 | 폴더 | 상태 |
 |---|---|---|---|
-| 0 | 부품 입고 검사 | - | 진행 중 |
-| 1 | 개발 환경 + Blink | [step1_blink](step1_blink) | 코드 준비 |
-| 2 | LED 링 제어 | - | 예정 |
+| 0 | 부품 입고 검사 | - | 완료 |
+| 1 | 개발 환경 + Blink | [step1_blink](step1_blink) | 완료 |
+| 2 | LED 링 제어 | [step2_led_ring](step2_led_ring) | 진행 중 |
 | 3 | ESP-NOW 송수신 | - | 예정 |
 | 4 | 버튼 → 무선 색 변경 | - | 예정 |
 | 5 | 모드 추가 | - | 예정 |
@@ -83,7 +83,9 @@ flowchart LR
 
 | 단계 | 문제 | 원인 | 해결 |
 |---|---|---|---|
-| - | - | - | - |
+| 1 | USB를 꽂아도 PC가 반응하지 않고 파란불과 빨간불만 켜짐 | ESP32 보드가 아니라 TP4056 충전 모듈을 꽂음 | ESP32-C3 SuperMini에 USB를 연결 |
+| 1 | 보드 연결이 붙었다 끊겼다 반복 | 기존 펌웨어가 USB를 계속 재시작시키는 상태로 추정 | 업로드를 시작하니 멈춤. 계속되면 BOOT를 누른 채 RESET 후 업로드 |
+| 1 | 업로드 오류 `This chip is ESP32-C3, not ESP32-S3` | IDE에서 보드를 ESP32-S3로 선택함 | 보드를 `ESP32C3 Dev Module`로 변경 |
 
 ## 문서
 
