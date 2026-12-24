@@ -70,7 +70,7 @@ flowchart LR
 | 단계 | 내용 | 폴더 | 상태 |
 |---|---|---|---|
 | 0 | 부품 입고 검사 | - | 완료 |
-| 1 | 개발 환경 + Blink | [step1_blink](step1_blink) | 완료 |
+| 1 | 개발 환경 + Blink | [step1_blink](step1_blink) | 완료 (보드 4개 모두 업로드·깜빡임 검사 통과) |
 | 2 | LED 링 제어 | [step2_led_ring](step2_led_ring) | 진행 중 |
 | 3 | ESP-NOW 송수신 | - | 예정 |
 | 4 | 버튼 → 무선 색 변경 | - | 예정 |
